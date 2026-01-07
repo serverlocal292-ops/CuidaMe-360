@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CuidaMe-360</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+    h1 { color: #2E86C1; }
+  </style>
+</head>
+<body>
+  <h1>Bienvenido a CuidaMe-360</h1>
+  <p>Esta es mi página publicada gratis con GitHub Pages.</p>
+</body>
+</html>
